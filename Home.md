@@ -1,4 +1,4 @@
-###Welcome to the random wiki, where the random knowledge all comes together!
+###Welcome to the random wiki, where all random knowledge comes together!
 
 *Wow
 *Such
