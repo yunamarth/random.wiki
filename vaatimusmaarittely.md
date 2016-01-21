@@ -84,7 +84,7 @@ Tunnistetut asiakasprofiilit
 
 ## Asiakasprofiilit (Customer Profiles)
 
-https://www.lucidchart.com/publicSegments/view/e4706a0e-5cc3-4322-b2bc-90bcd96a5800/image.png
+![](https://www.lucidchart.com/publicSegments/view/e4706a0e-5cc3-4322-b2bc-90bcd96a5800/image.png)
 
 Esimerkkejä! korvatkaa
 
