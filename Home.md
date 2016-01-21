@@ -1,7 +1,7 @@
 ###Welcome to the random wiki, where all random knowledge comes together!
 
-##Smaller eh
-#Smallest eh
+##Bigger eh
+#Enormous eh
 
 * Wow
 * Such
