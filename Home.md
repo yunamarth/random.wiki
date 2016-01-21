@@ -3,7 +3,7 @@
 ##Bigger eh
 #Enormous eh
 
-_coolness_
+[Open to view my awesome hair](pink_hair) _coolness_
 
 * Wow
 * Such
