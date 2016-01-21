@@ -89,9 +89,9 @@ Tunnistetut asiakasprofiilit
 Esimerkkejä! korvatkaa
 
   * [Asiakas 1](asiakasprofiili1) 
-  * Asiakas 2, Riku Rikas, 30, IT Yrittäjä, asuinpaikka tuntematon, kotoisin nomands land 
-  * Asiakas 3, Siiri Koikkalainen 99, suurmummo, Hankasalmi, (Sokea)
-  * Asiakas 4, John Rambu, 55, tuntematon, Helsinki, (Bad Man)
+  * [Asiakas 2](asiakasprofiili2)
+  * [Asiakas 3](asiakasprofiili3)
+  * [Asiakas 4](asiakasprofiili4)
 
 Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
 
