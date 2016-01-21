@@ -84,6 +84,8 @@ Tunnistetut asiakasprofiilit
 
 ## Asiakasprofiilit (Customer Profiles)
 
+https://www.lucidchart.com/publicSegments/view/e4706a0e-5cc3-4322-b2bc-90bcd96a5800/image.png
+
 Esimerkkejä! korvatkaa
 
   * Asiakas 1, Mauno Mainio, 67, eläkeläinen, Vierumäki, kotosin Pohjois-Savosta (Matematiikan opettaja)
